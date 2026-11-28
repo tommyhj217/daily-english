@@ -1,0 +1,12 @@
+{
+  "name": "Daily English 12주",
+  "short_name": "Daily English",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f5fb",
+  "theme_color": "#5b4ee6",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
