@@ -5,6 +5,9 @@
 
 ## 바로 시작하기
 
+**앱 주소: https://tommyhj217.github.io/daily-english/**
+휴대폰 Chrome에서 열고 **메뉴 → 홈 화면에 추가** 하면 앱처럼 쓸 수 있어요.
+
 ### PC에서
 `index.html` 을 **Chrome 또는 Edge**로 열면 끝. (음성 인식 채점은 Chrome/Edge에서 동작)
 
